@@ -3,15 +3,21 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Target
+  - Wall
+  - Zombie
+  - Enemy
+  - Waypoints
+  - ZombieHand
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Ground
   - Water
   - UI
-  - 
+  - WeaponRender
   - 
   - 
   - 
