@@ -38,6 +38,8 @@ public class Enemy : MonoBehaviour
             isDead = true;
             //animator.SetTrigger("DIE");
             SoundManager.Instance.zombieChannel2.PlayOneShot(SoundManager.Instance.zombieDeath);
+
+            StartCoroutine(DestroyAfterAnimation());
         }
         else
         {
@@ -45,6 +47,7 @@ public class Enemy : MonoBehaviour
 
             SoundManager.Instance.zombieChannel2.PlayOneShot(SoundManager.Instance.zombieHurt);
         }
+        
     }
 
     private void OnDrawGizmos()
@@ -53,10 +56,16 @@ public class Enemy : MonoBehaviour
         Gizmos.DrawWireSphere(transform.position, 2.5f);
 
         Gizmos.color = Color.blue;
-        Gizmos.DrawWireSphere(transform.position, 18f);
+        Gizmos.DrawWireSphere(transform.position, 400f);
 
         Gizmos.color = Color.green;
-        Gizmos.DrawWireSphere(transform.position, 21f);
+        Gizmos.DrawWireSphere(transform.position, 401f);
 
+    }
+
+    IEnumerator DestroyAfterAnimation()
+    {
+        yield return new WaitForSeconds(2.5f);
+        Destroy(gameObject);
     }
 }

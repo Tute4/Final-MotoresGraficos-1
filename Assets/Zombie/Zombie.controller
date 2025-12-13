@@ -231,7 +231,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   chaseSpeed: 6
-  stopChasingDistance: 21
+  stopChasingDistance: 401
   attackingDistance: 2.5
 --- !u!1102 &-1431215791033583929
 AnimatorState:
@@ -474,7 +474,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   idleTime: 4
-  detectionAreaRadius: 18
+  detectionAreaRadius: 400
 --- !u!1102 &4375466345355090084
 AnimatorState:
   serializedVersion: 6
@@ -543,7 +543,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   patrolingTime: 10
-  detectionArea: 18
+  detectionArea: 400
   patrolSpeed: 1.5
 --- !u!1102 &7479892638728265230
 AnimatorState:

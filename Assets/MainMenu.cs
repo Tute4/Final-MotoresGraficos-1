@@ -5,8 +5,11 @@ using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
-    public void PlayGame()
+    string newGameScene = "Level 1";
+
+    public void StartNewGame()
     {
-        SceneManager.LoadSceneAsync(1);
+        SceneManager.LoadScene(newGameScene);
+        
     }
 }
